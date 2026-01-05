@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projeler - Berkant Kazangirler</title>
+    <link href="styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <header class="site-header">
+        <div class="header-container">
+          <a href="main.html" class="logo-link">
+            <img src="berkant.png" alt="Profile" class="logo-image" />
+          </a>
+          <ul class="main-nav">
+            <li><a href="about.html">Hakkımda</a></li>
+            <li><a href="projects.html" class="active">Projeler</a></li>
+          </ul>
+          <div class="header-actions">
+            <button class="menu-button">
+              Menu
+              <svg viewBox="0 0 8 6" aria-hidden="true">
+                <path
+                  d="M1.75 1.75 4 4.25l2.25-2.5"
+                  fill="none"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </button>
+            <button class="theme-toggle">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M17.25 16.22a6.937 6.937 0 0 1-9.47-9.47 7.451 7.451 0 1 0 9.47 9.47ZM12.75 7C17 7 17 2.75 17 2.75S17 7 21.25 7C17 7 17 11.25 17 11.25S17 7 12.75 7Z"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div class="mobile-menu">
+        <div class="mobile-menu-content">
+          <div class="mobile-menu-panel">
+            <div class="mobile-menu-header">
+              <span class="mobile-menu-title">Navigation</span>
+              <button class="close-menu-button">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="m17.25 6.75-10.5 10.5M6.75 6.75l10.5 10.5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+            <nav class="mobile-menu-nav">
+              <a href="about.html">Hakkımda</a>
+              <a href="projects.html">Projeler</a>
+            </nav>
+          </div>
+        </div>
+      </div>
+
+      <section class="projects-intro">
+        <h1 class="projects-title">
+          Kod yazdığım her satır, bir sorunu çözme tutkusundan doğdu.
+        </h1>
+        <p class="projects-description">
+          2021'de ilk robotumu kodladığımdan beri, merakım beni sürekli yeni
+          alanlara sürükledi. FRC robotları, otonom elektrikli araçlar, tıbbi
+          yapay zeka sistemleri, roket avionikleri... Her proje, bir öncekinden
+          öğrendiklerimin üzerine inşa edildi. Yarışmalarda kazandığım dereceler
+          gurur verici ama asıl tatmin, çözülmesi imkansız görünen problemleri
+          adım adım parçalayıp çözdüğüm anlarda geliyor. Takım kaptanlıklarım
+          sayesinde sadece kod yazmayı değil, insanları bir vizyon etrafında
+          toplamayı da öğrendim. Şimdi bu deneyimleri, daha büyük etki yaratacak
+          projelere dönüştürüyorum.
+        </p>
+      </section>
+
+      <div class="projects-grid">
+        <div class="projects-row">
+          <article class="project-card">
+            <div class="project-logo">
+              <img
+                src="data:image/png;base64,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"
+                alt="SafranTech FRC"
+              />
+            </div>
+            <span class="project-name">SafranTech FRC</span>
+            <p class="project-description">
+              4 yıllık FRC yolculuğumun zirvesi: 2025 Ankara Regional Winner.
+              ARGE üyesinden Takım Kaptanlığına uzanan bu süreçte, 6 bölgesel
+              yarışmada robot tasarımı, programlama ve stratejik karar alma
+              süreçlerini yönettim. Yazılım ve PR kaptanlıklarıyla birlikte
+              takımı zirveye taşıdım.
+            </p>
+            <div class="project-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M15.712 11.823a.75.75 0 1 0 1.06 1.06l-1.06-1.06Zm-4.95 1.768a.75.75 0 0 0 1.06-1.06l-1.06 1.06Zm-2.475-1.414a.75.75 0 1 0-1.06-1.06l1.06 1.06Zm4.95-1.768a.75.75 0 1 0-1.06 1.06l1.06-1.06Zm3.359.53-.884.884 1.06 1.06.885-.883-1.061-1.06Zm-4.95-2.12 1.414-1.415L12 6.344l-1.415 1.413 1.061 1.061Zm0 3.535a2.5 2.5 0 0 1 0-3.536l-1.06-1.06a4 4 0 0 0 0 5.656l1.06-1.06Zm4.95-4.95a2.5 2.5 0 0 1 0 3.535L17.656 12a4 4 0 0 0 0-5.657l-1.06 1.06Zm1.06-1.06a4 4 0 0 0-5.656 0l1.06 1.06a2.5 2.5 0 0 1 3.536 0l1.06-1.06Zm-7.07 7.07.176.177 1.06-1.06-.176-.177-1.06 1.06Zm-3.183-.353.884-.884-1.06-1.06-.884.883 1.06 1.06Zm4.95 2.121-1.414 1.414 1.06 1.06 1.415-1.413-1.06-1.061Zm0-3.536a2.5 2.5 0 0 1 0 3.536l1.06 1.06a4 4 0 0 0 0-5.656l-1.06 1.06Zm-4.95 4.95a2.5 2.5 0 0 1 0-3.535L6.344 12a4 4 0 0 0 0 5.656l1.06-1.06Zm-1.06 1.06a4 4 0 0 0 5.657 0l-1.061-1.06a2.5 2.5 0 0 1-3.535 0l-1.061 1.06Zm7.07-7.07-.176-.177-1.06 1.06.176.178 1.06-1.061Z"
+                  fill="currentColor"
+                ></path>
+              </svg>
+              <span class="project-link-text">safrantech.org</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-logo">
+              <img
+                src="https://avatars.githubusercontent.com/u/72344588?s=200&v=4"
+                alt="InnoVentures"
+              />
+            </div>
+            <span class="project-name">InnoVentures</span>
+            <p class="project-description">
+              İlk profesyonel yazılım deneyimim. 2024 yılında stajyer
+              geliştirici olarak React, Node.js ve MongoDB kullanarak gerçek
+              müşteri projeleri geliştirdim. Agile metodolojisi, git workflow ve
+              production-level code standartlarını öğrendim. Yarışma
+              robotlarından ticari yazılıma geçiş yaptım.
+            </p>
+            <div class="project-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M15.712 11.823a.75.75 0 1 0 1.06 1.06l-1.06-1.06Zm-4.95 1.768a.75.75 0 0 0 1.06-1.06l-1.06 1.06Zm-2.475-1.414a.75.75 0 1 0-1.06-1.06l1.06 1.06Zm4.95-1.768a.75.75 0 1 0-1.06 1.06l1.06-1.06Zm3.359.53-.884.884 1.06 1.06.885-.883-1.061-1.06Zm-4.95-2.12 1.414-1.415L12 6.344l-1.415 1.413 1.061 1.061Zm0 3.535a2.5 2.5 0 0 1 0-3.536l-1.06-1.06a4 4 0 0 0 0 5.656l1.06-1.06Zm4.95-4.95a2.5 2.5 0 0 1 0 3.535L17.656 12a4 4 0 0 0 0-5.657l-1.06 1.06Zm1.06-1.06a4 4 0 0 0-5.656 0l1.06 1.06a2.5 2.5 0 0 1 3.536 0l1.06-1.06Zm-7.07 7.07.176.177 1.06-1.06-.176-.177-1.06 1.06Zm-3.183-.353.884-.884-1.06-1.06-.884.883 1.06 1.06Zm4.95 2.121-1.414 1.414 1.06 1.06 1.415-1.413-1.06-1.061Zm0-3.536a2.5 2.5 0 0 1 0 3.536l1.06 1.06a4 4 0 0 0 0-5.656l-1.06 1.06Zm-4.95 4.95a2.5 2.5 0 0 1 0-3.535L6.344 12a4 4 0 0 0 0 5.656l1.06-1.06Zm-1.06 1.06a4 4 0 0 0 5.657 0l-1.061-1.06a2.5 2.5 0 0 1-3.535 0l-1.061 1.06Zm7.07-7.07-.176-.177-1.06 1.06.176.178 1.06-1.061Z"
+                  fill="currentColor"
+                ></path>
+              </svg>
+              <span class="project-link-text">innoventures.tech</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-logo">
+              <img
+                src="https://media.licdn.com/dms/image/v2/C4D0BAQFc3AuvFt4PBw/company-logo_200_200/company-logo_200_200/0/1644612497970?e=1769040000&v=beta&t=TKoMsgLnGWeoA91yCOTZE7BDUfAAJTi__SoiV2LPT3U"
+                alt="KarVolt"
+              />
+            </div>
+            <span class="project-name">KarVolt Elektromobil</span>
+            <p class="project-description">
+              Türkiye'nin en prestijli elektrikli araç yarışmasında çift
+              derecelik: Performans ve İvmelenme 2. lik. Yazılım Kaptanı olarak
+              otonom sürüş algoritmaları, gerçek zamanlı enerji optimizasyonu ve
+              batarya yönetim sistemleri geliştirdim. Şu anda takımda yazılım
+              liderliğine devam ediyorum.
+            </p>
+            <div class="project-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M15.712 11.823a.75.75 0 1 0 1.06 1.06l-1.06-1.06Zm-4.95 1.768a.75.75 0 0 0 1.06-1.06l-1.06 1.06Zm-2.475-1.414a.75.75 0 1 0-1.06-1.06l1.06 1.06Zm4.95-1.768a.75.75 0 1 0-1.06 1.06l1.06-1.06Zm3.359.53-.884.884 1.06 1.06.885-.883-1.061-1.06Zm-4.95-2.12 1.414-1.415L12 6.344l-1.415 1.413 1.061 1.061Zm0 3.535a2.5 2.5 0 0 1 0-3.536l-1.06-1.06a4 4 0 0 0 0 5.656l1.06-1.06Zm4.95-4.95a2.5 2.5 0 0 1 0 3.535L17.656 12a4 4 0 0 0 0-5.657l-1.06 1.06Zm1.06-1.06a4 4 0 0 0-5.656 0l1.06 1.06a2.5 2.5 0 0 1 3.536 0l1.06-1.06Zm-7.07 7.07.176.177 1.06-1.06-.176-.177-1.06 1.06Zm-3.183-.353.884-.884-1.06-1.06-.884.883 1.06 1.06Zm4.95 2.121-1.414 1.414 1.06 1.06 1.415-1.413-1.06-1.061Zm0-3.536a2.5 2.5 0 0 1 0 3.536l1.06 1.06a4 4 0 0 0 0-5.656l-1.06 1.06Zm-4.95 4.95a2.5 2.5 0 0 1 0-3.535L6.344 12a4 4 0 0 0 0 5.656l1.06-1.06Zm-1.06 1.06a4 4 0 0 0 5.657 0l-1.061-1.06a2.5 2.5 0 0 1-3.535 0l-1.061 1.06Zm7.07-7.07-.176-.177-1.06 1.06.176.178 1.06-1.061Z"
+                  fill="currentColor"
+                ></path>
+              </svg>
+              <span class="project-link-text">teknofest.org</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-row">
+          <article class="project-card">
+            <div class="project-logo">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/tr/1/1d/Teknofest_logo.png"
+                alt="Health AI"
+              />
+            </div>
+            <span class="project-name">Sağlıkta Yapay Zeka</span>
+            <p class="project-description">
+              Ardışık iki yıl ödül kazanan yapay zeka projesi: 2024 Gelişim
+              Raporu ve 2025 Teknik Rapor. Takım Kaptanı olarak deep learning
+              tabanlı tıbbi görüntü analiz sistemi, CNN mimarileri ve hasta tanı
+              destek algoritmaları geliştirdim. Sağlık sektöründe yapay zeka
+              uygulamalarında öncü bir çalışma.
+            </p>
+            <div class="project-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M15.712 11.823a.75.75 0 1 0 1.06 1.06l-1.06-1.06Zm-4.95 1.768a.75.75 0 0 0 1.06-1.06l-1.06 1.06Zm-2.475-1.414a.75.75 0 1 0-1.06-1.06l1.06 1.06Zm4.95-1.768a.75.75 0 1 0-1.06 1.06l1.06-1.06Zm3.359.53-.884.884 1.06 1.06.885-.883-1.061-1.06Zm-4.95-2.12 1.414-1.415L12 6.344l-1.415 1.413 1.061 1.061Zm0 3.535a2.5 2.5 0 0 1 0-3.536l-1.06-1.06a4 4 0 0 0 0 5.656l1.06-1.06Zm4.95-4.95a2.5 2.5 0 0 1 0 3.535L17.656 12a4 4 0 0 0 0-5.657l-1.06 1.06Zm1.06-1.06a4 4 0 0 0-5.656 0l1.06 1.06a2.5 2.5 0 0 1 3.536 0l1.06-1.06Zm-7.07 7.07.176.177 1.06-1.06-.176-.177-1.06 1.06Zm-3.183-.353.884-.884-1.06-1.06-.884.883 1.06 1.06Zm4.95 2.121-1.414 1.414 1.06 1.06 1.415-1.413-1.06-1.061Zm0-3.536a2.5 2.5 0 0 1 0 3.536l1.06 1.06a4 4 0 0 0 0-5.656l-1.06 1.06Zm-4.95 4.95a2.5 2.5 0 0 1 0-3.535L6.344 12a4 4 0 0 0 0 5.656l1.06-1.06Zm-1.06 1.06a4 4 0 0 0 5.657 0l-1.061-1.06a2.5 2.5 0 0 1-3.535 0l-1.061 1.06Zm7.07-7.07-.176-.177-1.06 1.06.176.178 1.06-1.061Z"
+                  fill="currentColor"
+                ></path>
+              </svg>
+              <span class="project-link-text">teknofest.org</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-logo">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/tr/1/1d/Teknofest_logo.png"
+                alt="UAV"
+              />
+            </div>
+            <span class="project-name">İHA (Döner Kanat)</span>
+            <p class="project-description">
+              Otonom drone teknolojilerinde uzmanlaşma: 2024 Sunum Raporu ödülü.
+              Takım Kaptanı olarak PID kontrol sistemleri, waypoint navigasyonu,
+              sensör füzyonu ve görev planlama algoritmaları tasarlayıp
+              kodladım. ArduPilot tabanlı custom otonom uçuş yazılımı
+              geliştirdim.
+            </p>
+            <div class="project-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M15.712 11.823a.75.75 0 1 0 1.06 1.06l-1.06-1.06Zm-4.95 1.768a.75.75 0 0 0 1.06-1.06l-1.06 1.06Zm-2.475-1.414a.75.75 0 1 0-1.06-1.06l1.06 1.06Zm4.95-1.768a.75.75 0 1 0-1.06 1.06l1.06-1.06Zm3.359.53-.884.884 1.06 1.06.885-.883-1.061-1.06Zm-4.95-2.12 1.414-1.415L12 6.344l-1.415 1.413 1.061 1.061Zm0 3.535a2.5 2.5 0 0 1 0-3.536l-1.06-1.06a4 4 0 0 0 0 5.656l1.06-1.06Zm4.95-4.95a2.5 2.5 0 0 1 0 3.535L17.656 12a4 4 0 0 0 0-5.657l-1.06 1.06Zm1.06-1.06a4 4 0 0 0-5.656 0l1.06 1.06a2.5 2.5 0 0 1 3.536 0l1.06-1.06Zm-7.07 7.07.176.177 1.06-1.06-.176-.177-1.06 1.06Zm-3.183-.353.884-.884-1.06-1.06-.884.883 1.06 1.06Zm4.95 2.121-1.414 1.414 1.06 1.06 1.415-1.413-1.06-1.061Zm0-3.536a2.5 2.5 0 0 1 0 3.536l1.06 1.06a4 4 0 0 0 0-5.656l-1.06 1.06Zm-4.95 4.95a2.5 2.5 0 0 1 0-3.535L6.344 12a4 4 0 0 0 0 5.656l1.06-1.06Zm-1.06 1.06a4 4 0 0 0 5.657 0l-1.061-1.06a2.5 2.5 0 0 1-3.535 0l-1.061 1.06Zm7.07-7.07-.176-.177-1.06 1.06.176.178 1.06-1.061Z"
+                  fill="currentColor"
+                ></path>
+              </svg>
+              <span class="project-link-text">teknofest.org</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-logo">
+              <img
+                src="https://media.licdn.com/dms/image/v2/D4E0BAQGJ3Zcyk-KJJw/company-logo_200_200/company-logo_200_200/0/1685537743024?e=2147483647&v=beta&t=WA5FqSfUY_Pbi2SaquT00xZFO8CzXyGQVlfHYy8ZFfU"
+                alt="SolTrack"
+              />
+            </div>
+            <span class="project-name">SolTrack - Güneş Takip Sistemi</span>
+            <p class="project-description">
+              Sürdürülebilir enerji tutkumun ürünü: Çift eksen güneş takip
+              sistemi. Arduino tabanlı astronomik algoritma ve LDR sensör
+              füzyonuyla %40'a kadar enerji verimliliği artışı sağladım. 2024
+              Bartın Proje Pazarı'nda sergilenen ve şu an gerçek ortamda test
+              edilen bir sistem.
+            </p>
+            <div class="project-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M15.712 11.823a.75.75 0 1 0 1.06 1.06l-1.06-1.06Zm-4.95 1.768a.75.75 0 0 0 1.06-1.06l-1.06 1.06Zm-2.475-1.414a.75.75 0 1 0-1.06-1.06l1.06 1.06Zm4.95-1.768a.75.75 0 1 0-1.06 1.06l1.06-1.06Zm3.359.53-.884.884 1.06 1.06.885-.883-1.061-1.06Zm-4.95-2.12 1.414-1.415L12 6.344l-1.415 1.413 1.061 1.061Zm0 3.535a2.5 2.5 0 0 1 0-3.536l-1.06-1.06a4 4 0 0 0 0 5.656l1.06-1.06Zm4.95-4.95a2.5 2.5 0 0 1 0 3.535L17.656 12a4 4 0 0 0 0-5.657l-1.06 1.06Zm1.06-1.06a4 4 0 0 0-5.656 0l1.06 1.06a2.5 2.5 0 0 1 3.536 0l1.06-1.06Zm-7.07 7.07.176.177 1.06-1.06-.176-.177-1.06 1.06Zm-3.183-.353.884-.884-1.06-1.06-.884.883 1.06 1.06Zm4.95 2.121-1.414 1.414 1.06 1.06 1.415-1.413-1.06-1.061Zm0-3.536a2.5 2.5 0 0 1 0 3.536l1.06 1.06a4 4 0 0 0 0-5.656l-1.06 1.06Zm-4.95 4.95a2.5 2.5 0 0 1 0-3.535L6.344 12a4 4 0 0 0 0 5.656l1.06-1.06Zm-1.06 1.06a4 4 0 0 0 5.657 0l-1.061-1.06a2.5 2.5 0 0 1-3.535 0l-1.061 1.06Zm7.07-7.07-.176-.177-1.06 1.06.176.178 1.06-1.061Z"
+                  fill="currentColor"
+                ></path>
+              </svg>
+              <span class="project-link-text">github.com</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-row">
+          <article class="project-card">
+            <div class="project-logo">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/tr/1/1d/Teknofest_logo.png"
+                alt="Roket"
+              />
+            </div>
+            <span class="project-name">Roket Yarışması</span>
+            <p class="project-description">
+              İlk roketimi sıfırdan tasarladığım deneyim. Takım Kaptanı ve
+              Teknik Rapor yazarı olarak aerodinamik hesaplamalar, itki-ağırlık
+              optimizasyonu, paraşüt açılım mekanizması ve ivme-irtifa sensör
+              sistemi tasarladım. OpenRocket simülasyonları ve gerçek uçuş
+              testleriyle doğruladım.
+            </p>
+            <div class="project-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M15.712 11.823a.75.75 0 1 0 1.06 1.06l-1.06-1.06Zm-4.95 1.768a.75.75 0 0 0 1.06-1.06l-1.06 1.06Zm-2.475-1.414a.75.75 0 1 0-1.06-1.06l1.06 1.06Zm4.95-1.768a.75.75 0 1 0-1.06 1.06l1.06-1.06Zm3.359.53-.884.884 1.06 1.06.885-.883-1.061-1.06Zm-4.95-2.12 1.414-1.415L12 6.344l-1.415 1.413 1.061 1.061Zm0 3.535a2.5 2.5 0 0 1 0-3.536l-1.06-1.06a4 4 0 0 0 0 5.656l1.06-1.06Zm4.95-4.95a2.5 2.5 0 0 1 0 3.535L17.656 12a4 4 0 0 0 0-5.657l-1.06 1.06Zm1.06-1.06a4 4 0 0 0-5.656 0l1.06 1.06a2.5 2.5 0 0 1 3.536 0l1.06-1.06Zm-7.07 7.07.176.177 1.06-1.06-.176-.177-1.06 1.06Zm-3.183-.353.884-.884-1.06-1.06-.884.883 1.06 1.06Zm4.95 2.121-1.414 1.414 1.06 1.06 1.415-1.413-1.06-1.061Zm0-3.536a2.5 2.5 0 0 1 0 3.536l1.06 1.06a4 4 0 0 0 0-5.656l-1.06 1.06Zm-4.95 4.95a2.5 2.5 0 0 1 0-3.535L6.344 12a4 4 0 0 0 0 5.656l1.06-1.06Zm-1.06 1.06a4 4 0 0 0 5.657 0l-1.061-1.06a2.5 2.5 0 0 1-3.535 0l-1.061 1.06Zm7.07-7.07-.176-.177-1.06 1.06.176.178 1.06-1.061Z"
+                  fill="currentColor"
+                ></path>
+              </svg>
+              <span class="project-link-text">teknofest.org</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-logo">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/tr/1/1d/Teknofest_logo.png"
+                alt="Engelsiz Yaşam"
+              />
+            </div>
+            <span class="project-name">Engelsiz Yaşam Teknolojileri</span>
+            <p class="project-description">
+              Sosyal etki odaklı teknoloji geliştirme deneyimim. Yazılım Kaptan
+              Yardımcısı olarak engelli bireylere yönelik ses kontrollü akıllı
+              ev sistemi, nesne tanıma ve navigasyon asistanı geliştirdim.
+              Finale kadar yükseldiğimiz ve gerçek kullanıcılardan geri bildirim
+              aldığımız anlamlı bir proje.
+            </p>
+            <div class="project-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M15.712 11.823a.75.75 0 1 0 1.06 1.06l-1.06-1.06Zm-4.95 1.768a.75.75 0 0 0 1.06-1.06l-1.06 1.06Zm-2.475-1.414a.75.75 0 1 0-1.06-1.06l1.06 1.06Zm4.95-1.768a.75.75 0 1 0-1.06 1.06l1.06-1.06Zm3.359.53-.884.884 1.06 1.06.885-.883-1.061-1.06Zm-4.95-2.12 1.414-1.415L12 6.344l-1.415 1.413 1.061 1.061Zm0 3.535a2.5 2.5 0 0 1 0-3.536l-1.06-1.06a4 4 0 0 0 0 5.656l1.06-1.06Zm4.95-4.95a2.5 2.5 0 0 1 0 3.535L17.656 12a4 4 0 0 0 0-5.657l-1.06 1.06Zm1.06-1.06a4 4 0 0 0-5.656 0l1.06 1.06a2.5 2.5 0 0 1 3.536 0l1.06-1.06Zm-7.07 7.07.176.177 1.06-1.06-.176-.177-1.06 1.06Zm-3.183-.353.884-.884-1.06-1.06-.884.883 1.06 1.06Zm4.95 2.121-1.414 1.414 1.06 1.06 1.415-1.413-1.06-1.061Zm0-3.536a2.5 2.5 0 0 1 0 3.536l1.06 1.06a4 4 0 0 0 0-5.656l-1.06 1.06Zm-4.95 4.95a2.5 2.5 0 0 1 0-3.535L6.344 12a4 4 0 0 0 0 5.656l1.06-1.06Zm-1.06 1.06a4 4 0 0 0 5.657 0l-1.061-1.06a2.5 2.5 0 0 1-3.535 0l-1.061 1.06Zm7.07-7.07-.176-.177-1.06 1.06.176.178 1.06-1.061Z"
+                  fill="currentColor"
+                ></path>
+              </svg>
+              <span class="project-link-text">teknofest.org</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-logo">
+              <img
+                src="https://digiexpo.e-estonia.com/wp-content/uploads/2022/06/robotex_newlogo.png"
+                alt="Robotex"
+              />
+            </div>
+            <span class="project-name">Robotex 2024</span>
+            <p class="project-description">
+              Uluslararası robotik yarışmasında gümüş madalya. Safranbolu Bölge
+              Şampiyonası'nda tamamen otonom çizgi izleyen robot tasarladım. PID
+              kontrol, kamera tabanlı görüntü işleme ve hız optimizasyonu
+              algoritmaları kodlayarak milisaniye hassasiyetinde performans elde
+              ettim.
+            </p>
+            <div class="project-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M15.712 11.823a.75.75 0 1 0 1.06 1.06l-1.06-1.06Zm-4.95 1.768a.75.75 0 0 0 1.06-1.06l-1.06 1.06Zm-2.475-1.414a.75.75 0 1 0-1.06-1.06l1.06 1.06Zm4.95-1.768a.75.75 0 1 0-1.06 1.06l1.06-1.06Zm3.359.53-.884.884 1.06 1.06.885-.883-1.061-1.06Zm-4.95-2.12 1.414-1.415L12 6.344l-1.415 1.413 1.061 1.061Zm0 3.535a2.5 2.5 0 0 1 0-3.536l-1.06-1.06a4 4 0 0 0 0 5.656l1.06-1.06Zm4.95-4.95a2.5 2.5 0 0 1 0 3.535L17.656 12a4 4 0 0 0 0-5.657l-1.06 1.06Zm1.06-1.06a4 4 0 0 0-5.656 0l1.06 1.06a2.5 2.5 0 0 1 3.536 0l1.06-1.06Zm-7.07 7.07.176.177 1.06-1.06-.176-.177-1.06 1.06Zm-3.183-.353.884-.884-1.06-1.06-.884.883 1.06 1.06Zm4.95 2.121-1.414 1.414 1.06 1.06 1.415-1.413-1.06-1.061Zm0-3.536a2.5 2.5 0 0 1 0 3.536l1.06 1.06a4 4 0 0 0 0-5.656l-1.06 1.06Zm-4.95 4.95a2.5 2.5 0 0 1 0-3.535L6.344 12a4 4 0 0 0 0 5.656l1.06-1.06Zm-1.06 1.06a4 4 0 0 0 5.657 0l-1.061-1.06a2.5 2.5 0 0 1-3.535 0l-1.061 1.06Zm7.07-7.07-.176-.177-1.06 1.06.176.178 1.06-1.061Z"
+                  fill="currentColor"
+                ></path>
+              </svg>
+              <span class="project-link-text">robotex.international</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-row">
+          <article class="project-card">
+            <div class="project-logo">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/tr/1/1d/Teknofest_logo.png"
+                alt="Çevre Enerji"
+              />
+            </div>
+            <span class="project-name">Çevre ve Enerji Teknolojileri</span>
+            <p class="project-description">
+              İki yıllık sürdürülebilirlik yolculuğum. Yazılım Kaptanı olarak
+              akıllı enerji izleme sistemleri, IoT tabanlı veri toplama ve
+              analiz platformları geliştirdim. Karbon ayak izi hesaplama ve
+              optimize edilmiş enerji dağıtım algoritmaları tasarladım. Çevre
+              bilincini teknoloji ile buluşturdum.
+            </p>
+            <div class="project-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M15.712 11.823a.75.75 0 1 0 1.06 1.06l-1.06-1.06Zm-4.95 1.768a.75.75 0 0 0 1.06-1.06l-1.06 1.06Zm-2.475-1.414a.75.75 0 1 0-1.06-1.06l1.06 1.06Zm4.95-1.768a.75.75 0 1 0-1.06 1.06l1.06-1.06Zm3.359.53-.884.884 1.06 1.06.885-.883-1.061-1.06Zm-4.95-2.12 1.414-1.415L12 6.344l-1.415 1.413 1.061 1.061Zm0 3.535a2.5 2.5 0 0 1 0-3.536l-1.06-1.06a4 4 0 0 0 0 5.656l1.06-1.06Zm4.95-4.95a2.5 2.5 0 0 1 0 3.535L17.656 12a4 4 0 0 0 0-5.657l-1.06 1.06Zm1.06-1.06a4 4 0 0 0-5.656 0l1.06 1.06a2.5 2.5 0 0 1 3.536 0l1.06-1.06Zm-7.07 7.07.176.177 1.06-1.06-.176-.177-1.06 1.06Zm-3.183-.353.884-.884-1.06-1.06-.884.883 1.06 1.06Zm4.95 2.121-1.414 1.414 1.06 1.06 1.415-1.413-1.06-1.061Zm0-3.536a2.5 2.5 0 0 1 0 3.536l1.06 1.06a4 4 0 0 0 0-5.656l-1.06 1.06Zm-4.95 4.95a2.5 2.5 0 0 1 0-3.535L6.344 12a4 4 0 0 0 0 5.656l1.06-1.06Zm-1.06 1.06a4 4 0 0 0 5.657 0l-1.061-1.06a2.5 2.5 0 0 1-3.535 0l-1.061 1.06Zm7.07-7.07-.176-.177-1.06 1.06.176.178 1.06-1.061Z"
+                  fill="currentColor"
+                ></path>
+              </svg>
+              <span class="project-link-text">teknofest.org</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-logo">
+              <img
+                src="https://media.licdn.com/dms/image/v2/C560BAQFnkJVB04wLVw/company-logo_200_200/company-logo_200_200/0/1630591055960/riders_ai_logo?e=2147483647&v=beta&t=Yjty-DBaY6kzlw_CdfLRi0LIhzjx17SXdchg-OsK7WE"
+                alt="Riders.ai"
+              />
+            </div>
+            <span class="project-name">Riders.ai</span>
+            <p class="project-description">
+              SafranTech'in otonom araç macerasını yönettim. 5. sezon Takım
+              Kaptanı olarak computer vision, lane detection, object recognition
+              ve path planning algoritmaları geliştirdim. ROS, OpenCV ve
+              TensorFlow kullanarak gerçek zamanlı karar verme sistemi kurdum.
+            </p>
+            <div class="project-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M15.712 11.823a.75.75 0 1 0 1.06 1.06l-1.06-1.06Zm-4.95 1.768a.75.75 0 0 0 1.06-1.06l-1.06 1.06Zm-2.475-1.414a.75.75 0 1 0-1.06-1.06l1.06 1.06Zm4.95-1.768a.75.75 0 1 0-1.06 1.06l1.06-1.06Zm3.359.53-.884.884 1.06 1.06.885-.883-1.061-1.06Zm-4.95-2.12 1.414-1.415L12 6.344l-1.415 1.413 1.061 1.061Zm0 3.535a2.5 2.5 0 0 1 0-3.536l-1.06-1.06a4 4 0 0 0 0 5.656l1.06-1.06Zm4.95-4.95a2.5 2.5 0 0 1 0 3.535L17.656 12a4 4 0 0 0 0-5.657l-1.06 1.06Zm1.06-1.06a4 4 0 0 0-5.656 0l1.06 1.06a2.5 2.5 0 0 1 3.536 0l1.06-1.06Zm-7.07 7.07.176.177 1.06-1.06-.176-.177-1.06 1.06Zm-3.183-.353.884-.884-1.06-1.06-.884.883 1.06 1.06Zm4.95 2.121-1.414 1.414 1.06 1.06 1.415-1.413-1.06-1.061Zm0-3.536a2.5 2.5 0 0 1 0 3.536l1.06 1.06a4 4 0 0 0 0-5.656l-1.06 1.06Zm-4.95 4.95a2.5 2.5 0 0 1 0-3.535L6.344 12a4 4 0 0 0 0 5.656l1.06-1.06Zm-1.06 1.06a4 4 0 0 0 5.657 0l-1.061-1.06a2.5 2.5 0 0 1-3.535 0l-1.061 1.06Zm7.07-7.07-.176-.177-1.06 1.06.176.178 1.06-1.061Z"
+                  fill="currentColor"
+                ></path>
+              </svg>
+              <span class="project-link-text">riders.ai</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-logo">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/ETwinning_Baku_by_Aytaj.jpg/330px-ETwinning_Baku_by_Aytaj.jpg"
+                alt="eTwinning"
+              />
+            </div>
+            <span class="project-name">eTwinning Uluslararası Projeleri</span>
+            <p class="project-description">
+              3+ yıldır Avrupa çapında işbirliği yapıyorum. Farklı ülkelerden
+              öğrencilerle ortak STEM projeleri, kültürlerarası teknoloji
+              atölyeleri ve dijital yetkinlik programları tasarladım. İngilizce
+              iletişim becerilerimi geliştirirken, küresel bakış açısı kazandım.
+            </p>
+            <div class="project-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M15.712 11.823a.75.75 0 1 0 1.06 1.06l-1.06-1.06Zm-4.95 1.768a.75.75 0 0 0 1.06-1.06l-1.06 1.06Zm-2.475-1.414a.75.75 0 1 0-1.06-1.06l1.06 1.06Zm4.95-1.768a.75.75 0 1 0-1.06 1.06l1.06-1.06Zm3.359.53-.884.884 1.06 1.06.885-.883-1.061-1.06Zm-4.95-2.12 1.414-1.415L12 6.344l-1.415 1.413 1.061 1.061Zm0 3.535a2.5 2.5 0 0 1 0-3.536l-1.06-1.06a4 4 0 0 0 0 5.656l1.06-1.06Zm4.95-4.95a2.5 2.5 0 0 1 0 3.535L17.656 12a4 4 0 0 0 0-5.657l-1.06 1.06Zm1.06-1.06a4 4 0 0 0-5.656 0l1.06 1.06a2.5 2.5 0 0 1 3.536 0l1.06-1.06Zm-7.07 7.07.176.177 1.06-1.06-.176-.177-1.06 1.06Zm-3.183-.353.884-.884-1.06-1.06-.884.883 1.06 1.06Zm4.95 2.121-1.414 1.414 1.06 1.06 1.415-1.413-1.06-1.061Zm0-3.536a2.5 2.5 0 0 1 0 3.536l1.06 1.06a4 4 0 0 0 0-5.656l-1.06 1.06Zm-4.95 4.95a2.5 2.5 0 0 1 0-3.535L6.344 12a4 4 0 0 0 0 5.656l1.06-1.06Zm-1.06 1.06a4 4 0 0 0 5.657 0l-1.061-1.06a2.5 2.5 0 0 1-3.535 0l-1.061 1.06Zm7.07-7.07-.176-.177-1.06 1.06.176.178 1.06-1.061Z"
+                  fill="currentColor"
+                ></path>
+              </svg>
+              <span class="project-link-text">etwinning.net</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-row">
+          <article class="project-card">
+            <div class="project-logo">
+              <img
+                src="https://images.seeklogo.com/logo-png/25/1/tubitak-logo-png_seeklogo-253775.png"
+                alt="TÜBİTAK"
+              />
+            </div>
+            <span class="project-name">TÜBİTAK 2209-A Araştırma Projesi</span>
+            <p class="project-description">
+              Akademik araştırma kariyerimin ilk adımı. 2025 yılında kabul
+              edilen proje yürütücülüğümle, robotik ve yapay zeka alanında özgün
+              bir araştırma yürütüyorum. TÜBİTAK desteğiyle bilimsel yöntemler
+              kullanarak yenilikçi çözümler geliştiriyor, makale yayınlamayı
+              hedefliyorum.
+            </p>
+            <div class="project-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M15.712 11.823a.75.75 0 1 0 1.06 1.06l-1.06-1.06Zm-4.95 1.768a.75.75 0 0 0 1.06-1.06l-1.06 1.06Zm-2.475-1.414a.75.75 0 1 0-1.06-1.06l1.06 1.06Zm4.95-1.768a.75.75 0 1 0-1.06 1.06l1.06-1.06Zm3.359.53-.884.884 1.06 1.06.885-.883-1.061-1.06Zm-4.95-2.12 1.414-1.415L12 6.344l-1.415 1.413 1.061 1.061Zm0 3.535a2.5 2.5 0 0 1 0-3.536l-1.06-1.06a4 4 0 0 0 0 5.656l1.06-1.06Zm4.95-4.95a2.5 2.5 0 0 1 0 3.535L17.656 12a4 4 0 0 0 0-5.657l-1.06 1.06Zm1.06-1.06a4 4 0 0 0-5.656 0l1.06 1.06a2.5 2.5 0 0 1 3.536 0l1.06-1.06Zm-7.07 7.07.176.177 1.06-1.06-.176-.177-1.06 1.06Zm-3.183-.353.884-.884-1.06-1.06-.884.883 1.06 1.06Zm4.95 2.121-1.414 1.414 1.06 1.06 1.415-1.413-1.06-1.061Zm0-3.536a2.5 2.5 0 0 1 0 3.536l1.06 1.06a4 4 0 0 0 0-5.656l-1.06 1.06Zm-4.95 4.95a2.5 2.5 0 0 1 0-3.535L6.344 12a4 4 0 0 0 0 5.656l1.06-1.06Zm-1.06 1.06a4 4 0 0 0 5.657 0l-1.061-1.06a2.5 2.5 0 0 1-3.535 0l-1.061 1.06Zm7.07-7.07-.176-.177-1.06 1.06.176.178 1.06-1.061Z"
+                  fill="currentColor"
+                ></path>
+              </svg>
+              <span class="project-link-text">tubitak.gov.tr</span>
+            </div>
+          </article>
+        </div>
+      </div>
+      <footer class="site-footer">
+        <div class="footer-links">
+          <a href="about.html">Hakkımda</a>
+          <a href="projects.html">Projeler</a>
+        </div>
+        <span class="footer-copyright"
+          >© 2026 Berkant Kazangirler. All rights reserved.</span
+        >
+      </footer>
+    </div>
+  </body>
+</html>
